@@ -11,7 +11,7 @@ El jugador tiene que recorrer unas salas y recoger algunas cosas. Esas cosas pue
 
 Es muy importante recorrer con mucha atención todos los espacios y salas, porque hay tarjetas, chips y munición en todos lados. Si por ejemplo el jugador pierde un chip, tendrá que regresar para buscarlo.
 
-También hay objetos con que el jugador (y los robots) puede(n) interactuar. Son cubos grandes y al dispararlos se mueven, el jugador necesitará moverlos para pasar a ciertas partes, o para interrumpir el camino de los robots.
+También hay objetos con que el jugador (y los robots) puede(n) interactuar. Son **cubos grandes** y al dispararlos se mueven, el jugador necesitará moverlos para pasar a ciertas partes, o para interrumpir el camino de los robots.
 
 ## Los niveles
 ### Sala 1
