@@ -3,15 +3,26 @@
 - **Robot fuerte**: Estos son los robots que tienen 10 vidas, así que son muy difíciles para matar, y es mejor guardar tus balas para otra cosas como el spawner. La mejor idea es intentar de evitar (o huir de) estos robots. El material de su cuerpo es más negro, se ve más como una capa de protección.
 - **Spawner**: Esto no es un enemigo directo, pero va poniendo robots en el mundo cada x segundos. Los segundos dependen de cuanto ha avanzado el jugador. El spawner puede ser destruido, el primer spawner tiene 3 vidas. Pero cuanto más avanza el jugador, más vidas tendrá el spawner. Así que no es una idea inteligente usar las balas de arma todo el tiempo.
 
+![](https://user-images.githubusercontent.com/56410697/146612970-16876038-6e4e-4142-a250-91d5aa81f347.png)
+
 ## Los objetos especiales
-El jugador tiene que recorrer unas salas y recoger algunas cosas. Esas cosas pueden ser:
+El jugador tiene que recorrer unas salas y recoger algunas cosas. Esas cosas pueden :
 - **Tarjetas**: Son tarjetas de entrada, se usa para abrir las puertas para seguir avanzando a las próximas salas y espacios del nivel.
 - **Chips**: Son los chips que tiene que colectar el jugador para ganar el juego, es la misión del jugador colectarlos todos porque contienen información importante sobre la fábrica de robots.
 - **Munición**: Son balas para el arma del jugador.
 
+
+![](https://user-images.githubusercontent.com/56410697/146612708-657d752e-5efd-44ff-bd0f-4013feceacc7.png)
+
+
 Es muy importante recorrer con mucha atención todos los espacios y salas, porque hay tarjetas, chips y munición en todos lados. Si por ejemplo el jugador pierde un chip, tendrá que regresar para buscarlo.
 
 También hay objetos con que el jugador (y los robots) puede(n) interactuar. Son **cubos grandes** y al dispararlos se mueven, el jugador necesitará moverlos para pasar a ciertas partes, o para interrumpir el camino de los robots.
+
+Los bloques se ven asi:
+
+
+![](https://user-images.githubusercontent.com/56410697/146612727-8e4ee494-692d-412e-97c7-6ff70b1b4351.PNG)
 
 ## Los niveles
 ### Sala 1
