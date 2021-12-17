@@ -25,6 +25,9 @@ Los bloques se ven asi:
 ![](https://user-images.githubusercontent.com/56410697/146612727-8e4ee494-692d-412e-97c7-6ff70b1b4351.PNG)
 
 ## Los niveles
+En el siguiente mapa, los bolos azules son los chips, los rectángulos rojos son las tarjetas de entrada, y los bolos amarillos son los spawners.
+![](https://user-images.githubusercontent.com/56410697/146616063-2072effd-6eb9-4fbc-93a7-f867b123831f.png)
+
 ### Sala 1
 El jugador empieza en un espacio justo antes de la sala de inicio. Cuando abre la puerta y entra la sala, a su izquierda hay un robot spawner. Cuando camina un poco más, a su derecha hay otro espacio con un robot más fuerte que los robots del spawner. También hay una puerta que va a la próxima sala, pero el jugador no podrá entrar si no ha encontrado la tarjeta de entrada. La tarjeta se encuentra atrás la puerta en el espacio con el robot más fuerte. Para entrar a ese espacio, tiene que mover los cubos grandes disparándolos. En ese espacio también hay un chip.
 
